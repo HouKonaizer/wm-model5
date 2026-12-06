@@ -10,7 +10,7 @@ An English entry point for external readers. The primary project documentation i
 in Russian (`README.md`, `THEORY.md`, `EQUATIONS.md`); this file mirrors the
 current state (docs date: 2026-11-23) in English.
 
-Research modes (off by default): measurement postulate (`fork-4`) and relational
+Research modes (planned, off by default): measurement postulate (`fork-4`) and relational
 time (`fork-7`) — feature-flagged branches of this same repository, not
 subprojects.
 
