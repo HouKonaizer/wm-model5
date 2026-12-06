@@ -1,4 +1,6 @@
-# WM — a Self-Consistent Five-Subspace Lattice Model
+# WM — a Self-Consistent Five-Sector Lattice Model
+
+*Historical name: “five subspaces”; a sector is a type of dynamics, not a region of space.*
 
 [![CI](https://github.com/HouKonaizer/wm-model5/actions/workflows/ci.yml/badge.svg)](https://github.com/HouKonaizer/wm-model5/actions)
 [![Python](https://img.shields.io/badge/python-3.11+-3776ab?logo=python&logoColor=white)](https://www.python.org/)
@@ -7,6 +9,10 @@
 An English entry point for external readers. The primary project documentation is
 in Russian (`README.md`, `THEORY.md`, `EQUATIONS.md`); this file mirrors the
 current state (docs date: 2026-11-23) in English.
+
+Research modes (off by default): measurement postulate (`fork-4`) and relational
+time (`fork-7`) — feature-flagged branches of this same repository, not
+subprojects.
 
 ## Positioning (honest)
 
